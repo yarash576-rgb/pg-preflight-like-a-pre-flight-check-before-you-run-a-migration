@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "tables": [
+    {
+      "schema": "public",
+      "name": "users",
+      "columns": [
+        {"name": "id", "type": "bigint", "nullable": false, "default": null},
+        {"name": "email", "type": "character varying(100)", "nullable": true, "default": null},
+        {"name": "legacy_flag", "type": "boolean", "nullable": true, "default": null}
+      ]
+    },
+    {
+      "schema": "public",
+      "name": "old_audit",
+      "columns": [
+        {"name": "id", "type": "bigint", "nullable": false, "default": null}
+      ]
+    }
+  ]
+}

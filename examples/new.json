@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "tables": [
+    {
+      "schema": "public",
+      "name": "users",
+      "columns": [
+        {"name": "id", "type": "bigint", "nullable": false, "default": null},
+        {"name": "email", "type": "text", "nullable": false, "default": null},
+        {"name": "public_id", "type": "uuid", "nullable": false, "default": "gen_random_uuid()"},
+        {"name": "country", "type": "text", "nullable": false, "default": null}
+      ]
+    },
+    {
+      "schema": "public",
+      "name": "orders",
+      "columns": [
+        {"name": "id", "type": "bigint", "nullable": false, "default": null},
+        {"name": "user_id", "type": "bigint", "nullable": false, "default": null},
+        {"name": "created_at", "type": "timestamp with time zone", "nullable": false, "default": "now()"}
+      ]
+    }
+  ]
+}
